@@ -1,0 +1,32 @@
+[{
+        "title": "Wangala : The Drummer's Offering to Saljong",
+        "date": "November 2022",
+        "description": "Documenting the Garo tribe's Vibrant Tribute to their Sun Deity",
+        "location": "Garo Hills, Meghalaya, India",
+        "image": "/projects/assets/projectThumb.png",
+        "slug": "Wangala _ The Drummer_s Offering to Saljong"
+    },
+    {
+        "title": "In the Name of God",
+        "date": "July 2022",
+        "description": "Rediscovering the Road to Freedom of the Ramnamis",
+        "location": "Janjgir-Champa, Chhattisgarh, India",
+        "image": "/projects/assets/projectThumb1.png",
+        "slug": "In the Name of God"
+    },
+    {
+        "title": "The Great Pilgrimage",
+        "date": "July 2022",
+        "description": "The Warkaris' Quest to Spiritual Enlightenment ",
+        "location": "Solapur, Maharashtra, India",
+        "image": "/projects/assets/projectThumb2.png",
+        "slug": "The Great Pilgrimage"
+    }, {
+        "title": "Shekhawati - The Cradle of Life",
+        "date": "August 2022",
+        "description": "Diving into the rich cultural history of a place lost in time",
+        "location": "Shekhawati, Rajasthan, India",
+        "image": "/projects/assets/projectThumb3.png",
+        "slug": "Shekhawati - The Cradle of Life"
+    }
+]
